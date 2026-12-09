@@ -175,3 +175,12 @@ dd { text-align: right; overflow-wrap: anywhere; min-width: 0; }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }
 }
+/* Подпись под заголовком главной */
+.tagline {
+  margin-top: 14px;
+  font: 13px var(--mono);
+  letter-spacing: .24em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+@media (max-width: 640px) { .tagline { font-size: 11px; letter-spacing: .16em; } }

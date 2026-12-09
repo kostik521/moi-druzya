@@ -32,7 +32,9 @@
           el("span", { class: "frame" }, el("span", { class: "shot" }, picture(a.photo, "", "фото"))),
           el("span", { class: "card-name" }, a.name))));
     return [
-      el("header", { class: "masthead" }, el("h1", {}, "МОИ ДРУЗЬЯ")),
+      el("header", { class: "masthead" },
+      el("h1", {}, "МОИ ДРУЗЬЯ"),
+      el("p", { class: "tagline" }, "рекомендую их послушать, умные вещи говорят")),
       el("ul", { class: "cards" }, ...cards),
     ];
   }
