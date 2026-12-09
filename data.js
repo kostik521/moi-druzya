@@ -239,7 +239,6 @@ window.COLLECTION = [
           "Убийца президента",
           "Пусто внутри",
           "Психочума",
-          "Название трека"
         ]
       },
       {
@@ -393,7 +392,7 @@ window.COLLECTION = [
     "links": [["YouTube Music","https://music.youtube.com/@Horus1613"],["Spotify","https://open.spotify.com/artist/1HCxHEbOOHXS0XAJTq3vdi"]],
     "albums": [
       {
-        "title": "Дом тысячи сквозняков",
+        "title": "Дом тысячи сквозняков (Horus)",
         "year": "2015",
         "cover": "images/dom.jpg",
         "tracks": [
@@ -408,7 +407,7 @@ window.COLLECTION = [
         ]
       },
       {
-        "title": "Прометей роняет факел",
+        "title": "Прометей роняет факел (Horus)",
         "year": "2018",
         "cover": "images/prometey.jpg",
         "tracks": [
@@ -425,7 +424,7 @@ window.COLLECTION = [
         ]
       },
       {
-        "title": "Рифмономикон",
+        "title": "Рифмономикон (Horus)",
         "year": "2019",
         "cover": "images/rifmonomikon.jpg",
         "tracks": [
@@ -446,7 +445,7 @@ window.COLLECTION = [
         ]
       },
       {
-        "title": "Герои вашего времени",
+        "title": "Герои вашего времени (Horus)",
         "year": "2021",
         "cover": "images/geroi.png",
         "tracks": [
@@ -461,7 +460,7 @@ window.COLLECTION = [
         ]
       },
       {
-        "title": "Ауфидерзейн (ft. SharOn)",
+        "title": "Ауфидерзейн (Horus) (ft. SharOn)",
         "year": "2022",
         "cover": "images/auf.jpg",
         "tracks": [
@@ -476,7 +475,7 @@ window.COLLECTION = [
         ]
       },
       {
-        "title": "Рагнарёк и точка",
+        "title": "Рагнарёк и точка (Horus)",
         "year": "2022",
         "cover": "images/ragnarok.jpg",
         "tracks": [
@@ -493,7 +492,7 @@ window.COLLECTION = [
         ]
       },
       {
-        "title": "Вечный поиск (ft. Зараза)",
+        "title": "Вечный поиск (Horus) (ft. Зараза)",
         "year": "2023",
         "cover": "images/poisk.jpg",
         "tracks": [
@@ -504,7 +503,7 @@ window.COLLECTION = [
         ]
       },
       {
-        "title": "Приворот гуманоида (ft. SharOn)",
+        "title": "Приворот гуманоида (Horus) (ft. SharOn)",
         "year": "2025",
         "cover": "images/privorot.jpg",
         "tracks": [
@@ -520,7 +519,7 @@ window.COLLECTION = [
         ]
       },
       {
-        "title": "Rigor Mortis",
+        "title": "Rigor Mortis (Horus)",
         "year": "2026",
         "cover": "images/rigor.jpg",
         "tracks": [
@@ -528,7 +527,7 @@ window.COLLECTION = [
         ]
       },
       {
-        "title": "Охлократия",
+        "title": "Охлократия (Проект Увечье)",
         "year": "2012",
         "cover": "images/hohlo.jpg",
         "tracks": [
@@ -546,7 +545,7 @@ window.COLLECTION = [
         ]
       },
       {
-        "title": "Роспечаль",
+        "title": "Роспечаль (Проект Увечье)",
         "year": "2014",
         "cover": "images/pechal.jpg",
         "tracks": [
@@ -563,7 +562,7 @@ window.COLLECTION = [
         ]
       },
       {
-        "title": "Тяжкие телесные",
+        "title": "Тяжкие телесные (Проект Увечье)",
         "year": "2011",
         "cover": "images/telesnie.jpg",
         "tracks": [
@@ -582,7 +581,7 @@ window.COLLECTION = [
         ]
       },
       {
-        "title": "Элементарные частицы (ft. Вадяра Блюз)",
+        "title": "Элементарные частицы (Луперкаль)(ft. Вадяра Блюз)",
         "year": "2012",
         "cover": "images/elementarnie.jpg",
         "tracks": [
@@ -595,7 +594,7 @@ window.COLLECTION = [
         ]
       },
       {
-        "title": "Sarcasm",
+        "title": "Sarcasm (Луперкаль)",
         "year": "2014",
         "cover": "images/sarcasm.jpg",
         "tracks": [
@@ -613,7 +612,7 @@ window.COLLECTION = [
         ]
       },
       {
-        "title": "Зимородок",
+        "title": "Зимородок (Луперкаль)",
         "year": "2016",
         "cover": "images/zima.jpg",
         "tracks": [
@@ -626,7 +625,7 @@ window.COLLECTION = [
         ]
       },
       {
-        "title": "Остальное",
+        "title": "Остальное (Horus, Луперкаль)",
         "year": "2015-2026",
         "cover": "images/хорусраздуплённыйc.png",
         "tracks": [
